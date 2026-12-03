@@ -1,0 +1,135 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: black;
+    color: white;
+}
+
+.navbar {
+    background-color: black;
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: space-around;
+    list-style-type: none;
+    margin: 0;
+    padding: 15px;
+}
+
+a {
+    display: inline-block;
+    color: rgb(253, 252, 252);
+    text-decoration: none;
+    transition: box-shadow 0.2s;
+}
+
+a:hover {
+    color: white;
+    box-shadow: 0 0 10px #00ffff;
+}
+
+.hero {
+    background-color: black;
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.65),
+        rgba(0, 0, 0, 0.65)
+    ), url("../images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    color: cyan;
+    padding: 200px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    text-align: right;
+}
+
+.hero h1 {
+    font-size: 48px;
+    text-align: right;
+}
+
+.hero a {
+    background-color: black;
+    padding: 10px 20px;
+}
+
+#gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+#gallery h2 {
+    width: 100%;
+    color: #6f09ff;
+    font-style: italic;
+}
+
+#gallery img {
+    width: 31%;
+    margin: 1%;
+    border: 3px solid transparent;
+    transition: transform 0.2s, box-shadow 0.2s, border 0.2s;
+}
+
+#gallery img:hover {
+    border: 3px solid #00ffff;
+    box-shadow: 0 0 12px #00ffff;
+    transform: scale(1.02);
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.card {
+    background-color: black;
+    padding: 20px;
+    margin: 10px;
+}
+
+.card h2 {
+    color: #ff00ff;
+    font-style: italic;
+}
+
+@media (max-width: 600px) {
+    .navbar ul {
+        flex-direction: column;
+        padding: 8px;
+    }
+
+    .hero {
+        padding: 140px 10px 10px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    #gallery {
+        flex-direction: column;
+    }
+
+    #gallery img {
+        width: 100%;
+        margin: 0 0 10px 0;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 10px;
+        margin: 5px;
+    }
+}
